@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>瘦素抵抗与脂肪代谢恶性循环</title>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true });
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #fff;
+    }
+    body {
+      font-family: "Helvetica Neue", sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 2rem 2rem 2rem;
+      line-height: 1.6;
+    }
+    .title-card-wrapper {
+      background-color: #f5f5f5;
+      width: 100vw;
+      margin-left: calc(-50vw + 50%);
+      padding: 2rem 0;
+      border-bottom: 4px solid #3498db;
+    }
+    .title-card {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 1rem;
+      text-align: center;
+    }
+    .title-card h1 {
+      margin: 0;
+      color: #2c3e50;
+      font-weight: 700;
+      font-size: 2rem;
+    }
+    .subtitle {
+      margin-top: 0.75rem;
+      color: #555;
+      font-size: 1rem;
+    }
+    .description {
+      margin: 1rem auto 2rem auto;
+      max-width: 800px;
+      color: #2c3e50;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .mermaid {
+      margin: 3rem auto 0;
+      text-align: center;
+      font-size: 3rem;
+      max-width: 100%;
+    }
+    .explanation {
+      max-width: 800px;
+      margin: 3rem auto 1rem auto;
+      padding: 1rem 1rem 1rem 1.5rem;
+      background-color: #f5f5f5;
+      border-radius: 8px;
+      color: #2c3e50;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .explanation h2 {
+      margin-top: 0;
+      color: #3498db;
+      font-weight: 700;
+    }
+    .references {
+      max-width: 800px;
+      margin: 3rem auto 1rem auto;
+      padding: 1rem 1rem 1rem 1.5rem;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+      color: #2c3e50;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .references h3 {
+      margin-top: 0;
+      color: #3498db;
+    }
+    .references ul {
+      padding-left: 1.5rem;
+    }
+    .references li {
+      margin-bottom: 0.5rem;
+    }
+    .bold {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="title-card-wrapper">
+    <div class="title-card">
+      <h1>瘦素抵抗与脂肪代谢恶性循环</h1>
+      <div class="subtitle">
+        脂肪堆积→瘦素分泌增加→瘦素信号受阻→脂肪代谢异常→加剧肥胖
+      </div>
+    </div>
+  </div>
+
+  <div class="description">
+    <span class="bold">瘦素抵抗：</span>脂肪细胞分泌的瘦素无法正常传递“饱腹”和“加速代谢”信号，导致食欲失控、脂肪分解受阻，形成“越胖越吃、越吃越胖”的恶性循环。<br>
+    该机制可通过下方流程图直观理解：
+  </div>
+
+  <div class="container">
+    <div class="mermaid">
+flowchart TD
+  classDef lightgreenBox fill:#e0e0e0,stroke:none,stroke-width:0,rx:8,ry:8;
+
+  A[🍔 高脂饮食/肥胖]:::lightgreenBox --> B[📈 脂肪细胞分泌瘦素增加]:::lightgreenBox
+  B --> C[🧿 瘦素受体敏感性下降（炎症/血脑屏障受阻）]:::lightgreenBox
+  C --> D[🚫 瘦素信号传导受阻]:::lightgreenBox
+  D --> E[🔺 食欲增加/能量消耗减少]:::lightgreenBox
+  D --> F[📊 脂肪合成增加/分解减少]:::lightgreenBox
+  E --> G[⚖️ 体重进一步上升]:::lightgreenBox
+  F --> G
+  </div>
+  </div>
+
+  <div class="explanation">
+    <h2>关键环节解析</h2>
+    <ul>
+      <li><strong>高脂饮食/肥胖：</strong>脂肪堆积刺激脂肪细胞分泌大量瘦素</li>
+      <li><strong>瘦素受体失灵：</strong>肥胖导致下丘脑受体对瘦素敏感性下降，或因炎症因子（如TNF-α）阻断信号通路</li>
+      <li><strong>代谢紊乱：</strong>瘦素无法抑制食欲，反而促使身体储存更多脂肪，同时抑制脂肪分解和能量消耗</li>
+    </ul>
+    <p>此循环会进一步引发胰岛素抵抗、慢性炎症等代谢问题，形成“肥胖-代谢异常”的恶性闭环[4,8](@ref)。</p>
+  </div>
+
+  <div class="explanation">
+    <h2>打破循环的突破口</h2>
+    <ul>
+      <li><strong>抗炎干预：</strong>减少促炎因子（如通过运动、低GI饮食）以恢复瘦素信号传导[2,8](@ref)。</li>
+      <li><strong>改善血脑屏障功能：</strong>补充维生素D、锌等营养素，增强瘦素向中枢的运输效率[8](@ref)。</li>
+      <li><strong>激活棕色脂肪：</strong>通过高强度间歇训练（HIIT）促进脂肪组织产热，打破脂肪堆积僵局[7](@ref)。</li>
+    </ul>
+  </div>
+
+  <div class="references">
+    <h3>参考文献</h3>
+   
+    <ul>
+      <li>1. 穆倩, 张志国. 瘦素抵抗相关机制的研究进展[J]. 中华内分泌代谢杂志, 2020.</li>
+      <li>2. 中国疾病预防控制中心. 肥胖与代谢异常的关联机制[J]. 公共卫生研究, 2025.</li>
+      <li>3. 胡大一. 运动对瘦素敏感性的影响机制[J]. 中国运动医学杂志, 2023.</li>
+  
+      <li>4. Friedman, J. M. Leptin and the endocrine control of energy balance. <em>Nature Reviews Endocrinology</em>, 2019, 15(8): 461–470. 
+     
+      </li>
+      <li>5. Myers, M. G., et al. Challenges and opportunities of defining clinical leptin resistance. <em>Cell Metabolism</em>, 2012, 15(2): 150–156.
+   
+      </li>
+      
+    </ul>
+  </div>
+</body>
+</html>
